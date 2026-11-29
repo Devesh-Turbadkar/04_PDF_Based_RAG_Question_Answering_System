@@ -29,34 +29,34 @@ Technology Stack
 RAG Architecture
        PDF Upload
             |
-            v
+            
      PDF Text Extraction
             |
-            v
+            
        Text Chunking
             |
-            v
+            
     Generate Embeddings
             |
-            v
+            
    PostgreSQL + pgvector
             |
-            v
+            
       User Question
             |
-            v
+            
     Question Embedding
             |
-            v
+            
   Vector Similarity Search
             |
-            v
+            
    Retrieve Relevant Chunks
             |
-            v
+            
        Ollama LLM
             |
-            v
+            
        Final Answer
 
 How RAG Works
