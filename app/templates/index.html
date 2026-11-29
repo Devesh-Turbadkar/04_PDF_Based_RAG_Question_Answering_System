@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF RAG Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">GENAI · RETRIEVAL AUGMENTED GENERATION</p>
+      <h1>PDF Question Answering</h1>
+      <p class="subheading">Upload a PDF and ask questions using its content.</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Upload a PDF</h2>
+      <form id="upload-form">
+        <input id="pdf-file" type="file" accept=".pdf,application/pdf" required>
+        <button type="submit">Upload and process</button>
+      </form>
+      <p id="upload-status" class="status"></p>
+      <h3>Uploaded documents</h3>
+      <ul id="document-list"><li>Loading documents...</li></ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Ask a question</h2>
+      <form id="chat-form">
+        <textarea id="question" rows="3" minlength="3"
+          placeholder="Example: What is the leave policy?" required></textarea>
+        <button type="submit">Ask question</button>
+      </form>
+      <p id="chat-status" class="status"></p>
+      <div id="answer" class="answer"></div>
+      <div id="sources"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
