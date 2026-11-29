@@ -32,3 +32,21 @@ button:hover { background: #3448bd; }
   padding: 10px 13px; margin: 9px 0; font-size: 13px;
 }
 li { margin: 5px 0; }
+
+#document-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    gap: 15px;
+}
+
+#document-list button {
+    display: inline-block;
+    background-color: #b91c1c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
